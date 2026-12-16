@@ -1,0 +1,24 @@
+# secrets and local config
+.env
+*.env
+*.ini
+*.ovpn
+secrets.json
+*.pubxml
+*.publishsettings
+
+# scratch and large data
+scratch/
+*.parquet
+*.pbix
+*.zip
+_to_delete/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# claude local settings
+.claude/settings.local.json
